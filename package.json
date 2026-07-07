@@ -1,13 +1,14 @@
 {
-  "name": "react-example",
+  "name": "vehicle-license-tax-game",
   "private": true,
   "version": "0.0.0",
   "type": "module",
+  "homepage": "https://junieo3o.github.io/Vehicle-License-Tax-Game/",
   "scripts": {
     "dev": "vite --port=3000 --host=0.0.0.0",
     "build": "vite build",
     "preview": "vite preview",
-    "clean": "rm -rf dist server.js",
+    "clean": "rm -rf dist",
     "lint": "tsc --noEmit"
   },
   "dependencies": {

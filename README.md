@@ -1,20 +1,25 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Vehicle License Tax Game
 
-# Run and deploy your AI Studio app
+這是一個使用 React + Vite 建立的交通工具與牌照稅教育遊戲。
 
-This contains everything you need to run your app locally.
+## 本地開發
 
-View your app in AI Studio: https://ai.studio/apps/d593080b-a8e9-482c-bcbd-f9766c3647e0
-
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
+1. 安裝依賴：
    `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
+2. 啟動開發伺服器：
    `npm run dev`
+3. 建置正式版本：
+   `npm run build`
+
+## GitHub Pages 部署
+
+這個專案已設定為可透過 GitHub Actions 自動部署到 GitHub Pages。
+
+部署位置：
+- https://junieo3o.github.io/Vehicle-License-Tax-Game/
+
+### 需要的設定
+
+1. 在 GitHub 儲存庫中開啟 Pages 設定。
+2. Source 選擇「GitHub Actions」。
+3. 推送到 main 分支後，Actions 會自動完成部署。
