@@ -1,0 +1,6 @@
+{
+  "name": "Vehicle Tax Match-3",
+  "description": "交通工具與牌照稅稅務教育消消樂遊戲，結合益智消除與稅務知識學習！",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
